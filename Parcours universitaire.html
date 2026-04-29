@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>ENSIBS - Diplômés</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background-color: white;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        header img {
+            height: 80px;
+        }
+
+        h1 {
+            margin-top: 10px;
+            font-size: 24px;
+        }
+
+        p {
+            width: 80%;
+            margin: 10px auto;
+            font-size: 14px;
+        }
+
+        .image-container {
+            margin-top: 20px;
+        }
+
+        .image-container img {
+            width: 80%;
+            max-width: 900px;
+            border-radius: 8px;
+        }
+
+        .buttons {
+            margin-top: 10px;
+        }
+
+        button {
+            padding: 8px 12px;
+            margin: 5px;
+            cursor: pointer;
+            border: 1px solid #333;
+            background: white;
+        }
+
+        button:hover {
+            background-color: #f0f0f0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="icone.png" alt="ENSIBS">
+</header>
+
+<h1>MON PARCOURS UNIVERSITAIRE</h1>
+
+<p>
+Yann
+</p>
+
+<div class="image-container">
+    <img id="mainImage" src="2022.jpg" alt="Promotion">
+</div>
+
+<div class="buttons">
+    <button onclick="changeImage('2022.jpg')">Lycée de St Blaise Douarnenez</button>
+    <button onclick="changeImage('2025.jpg')">BUT HSE à l'IUT de Lorient</button>
+    <button onclick="changeImage('2026.jpg')">ENSIBS Lorient en Génie industriel 4.0</button>
+   
+</div>
+
+<script>
+    function changeImage(imageName) {
+        document.getElementById("mainImage").src = imageName;
+    }
+</script>
+
+</body>
+</html>
